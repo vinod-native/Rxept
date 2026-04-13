@@ -1,0 +1,305 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "node_modules/react-native-vector-icons/Fonts/AntDesign.ttf",
+      "sha1": "4e77868439280fb434d4697c7b911271406c81f3"
+    },
+    {
+      "path": "node_modules/react-native-vector-icons/Fonts/Entypo.ttf",
+      "sha1": "12b5670eb178138f77285d5f2c246d3cc5fa67d6"
+    },
+    {
+      "path": "node_modules/react-native-vector-icons/Fonts/EvilIcons.ttf",
+      "sha1": "91d377ea3cf47490b256c2ed081704a7dabdae0c"
+    },
+    {
+      "path": "node_modules/react-native-vector-icons/Fonts/Feather.ttf",
+      "sha1": "e6604258b1ced5efd51360875d782fca65381d47"
+    },
+    {
+      "path": "node_modules/react-native-vector-icons/Fonts/FontAwesome.ttf",
+      "sha1": "13b1eab65a983c7a73bc7997c479d66943f7c6cb"
+    },
+    {
+      "path": "node_modules/react-native-vector-icons/Fonts/FontAwesome5_Brands.ttf",
+      "sha1": "3fa2d67cef22da5c3f3eb5730c6afbd6fecf0372"
+    },
+    {
+      "path": "node_modules/react-native-vector-icons/Fonts/FontAwesome5_Regular.ttf",
+      "sha1": "7d849a3981a716e2ba4a84634bc57d0b8054a6a3"
+    },
+    {
+      "path": "node_modules/react-native-vector-icons/Fonts/FontAwesome5_Solid.ttf",
+      "sha1": "c1b9fae262f42868c075ac865a8ab34920e20a2c"
+    },
+    {
+      "path": "node_modules/react-native-vector-icons/Fonts/FontAwesome6_Brands.ttf",
+      "sha1": "7ce89c71d5a51ac65b159c71422783dd86529c66"
+    },
+    {
+      "path": "node_modules/react-native-vector-icons/Fonts/FontAwesome6_Regular.ttf",
+      "sha1": "775e2ecfc18d22b177274453d4c014ca6be63208"
+    },
+    {
+      "path": "node_modules/react-native-vector-icons/Fonts/FontAwesome6_Solid.ttf",
+      "sha1": "2b8e11389d98122399667cf64941eb58497dc128"
+    },
+    {
+      "path": "node_modules/react-native-vector-icons/Fonts/Fontisto.ttf",
+      "sha1": "c090a3ec96a3f1bb9b615c2f3f204ce0dcdcdbc3"
+    },
+    {
+      "path": "node_modules/react-native-vector-icons/Fonts/Foundation.ttf",
+      "sha1": "4b2bce6c792493a4a5716b6fec2dbefe89492c3f"
+    },
+    {
+      "path": "node_modules/react-native-vector-icons/Fonts/Ionicons.ttf",
+      "sha1": "86e07c3d974eb09099e6e5a9b3b8310303cf0feb"
+    },
+    {
+      "path": "node_modules/react-native-vector-icons/Fonts/MaterialCommunityIcons.ttf",
+      "sha1": "4c2a838b00dbb5e8bb1b368fce0de534e8eb241c"
+    },
+    {
+      "path": "node_modules/react-native-vector-icons/Fonts/MaterialIcons.ttf",
+      "sha1": "7e02c3f005532ff4d24148567c84089756a7848a"
+    },
+    {
+      "path": "node_modules/react-native-vector-icons/Fonts/Octicons.ttf",
+      "sha1": "56acefc0731f35ee23b195b1c8cb5fa94a0db97b"
+    },
+    {
+      "path": "node_modules/react-native-vector-icons/Fonts/SimpleLineIcons.ttf",
+      "sha1": "9ffb81a5a11112e292f2cc323e98486bad597599"
+    },
+    {
+      "path": "node_modules/react-native-vector-icons/Fonts/Zocial.ttf",
+      "sha1": "6a48a962b06cc3acbdfd61df0d9a34744eea5e8d"
+    },
+    {
+      "path": "src/assets/fonts/Lato/demo.html",
+      "sha1": "9279169fd5901d532975794c58e059d2b5bdd3d9"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-Black.ttf",
+      "sha1": "345e0b0cbc600bb0073c5d3d68d9b92553539f82"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-Black.woff",
+      "sha1": "0b74e2379e2a61ce0634e1e2933bf81650f4e613"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-Black.woff2",
+      "sha1": "93f902d6cd01659ab4de523f76980c4c6fc58f8c"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-BlackItalic.ttf",
+      "sha1": "c7233420f6a4a1dd019e061b6c1c6a3b9f59f234"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-BlackItalic.woff",
+      "sha1": "02c4379e0889f247496836ea700383464f459922"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-BlackItalic.woff2",
+      "sha1": "951da416c6209d0c82a852f7a710357eb6ab57b9"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-Bold.ttf",
+      "sha1": "4533d86ff8e69b37152db508eaa0a141611060eb"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-Bold.woff",
+      "sha1": "8f0131f6db0f3298516ee1fe7c76a904ef7db218"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-Bold.woff2",
+      "sha1": "74ac37e0f5ca7c4521e3d38e84cc508d6aceedbe"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-BoldItalic.ttf",
+      "sha1": "d1962bdd37c59fe453f822dfb3cb0e71fcbd97cc"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-BoldItalic.woff",
+      "sha1": "5d531848232e49f5b6cb565524195992a45ffaa5"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-BoldItalic.woff2",
+      "sha1": "c39aa10ab0d41fdfd35c237cc43a12849163f8da"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-Hairline.ttf",
+      "sha1": "f04d997e49a4e28352ef99202938cead3acae40f"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-Hairline.woff",
+      "sha1": "3686c61efd7a0aedd5c5ef0a3343a7de337cbaaa"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-Hairline.woff2",
+      "sha1": "99ddc6810117ab354801cc5c378886b4ea372c92"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-HairlineItalic.ttf",
+      "sha1": "cc4fc4241ecf5601eddfcaca806500d2b36ca9c3"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-HairlineItalic.woff",
+      "sha1": "2ad90b4182673f8bc1ec60fd3bdb0cfbfadb4a35"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-HairlineItalic.woff2",
+      "sha1": "017ceca05feb6f38590ecc71e6d0f18dbe417ea9"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-Heavy.ttf",
+      "sha1": "1d41ab2c539ee024dd95dc92c4458eb84e27c5c7"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-Heavy.woff",
+      "sha1": "60de1671966696846a0b392021ca8581a4d7fcf2"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-Heavy.woff2",
+      "sha1": "cd17cf65fde88f950a7e3aa5b424c82a2272a63d"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-HeavyItalic.ttf",
+      "sha1": "952764b2815580ada6c68c5638b1f84559d49916"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-HeavyItalic.woff",
+      "sha1": "aaa70875d085151430d6bd61d6e250db9cce9e4a"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-HeavyItalic.woff2",
+      "sha1": "5d69580410216c5b4b406acabb1cdc1af77e9721"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-Italic.ttf",
+      "sha1": "15f1513c62f690f3f17184ffe563eff960d559f5"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-Italic.woff",
+      "sha1": "c81603669601ae938442db763e13ae0d6c90646e"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-Italic.woff2",
+      "sha1": "bca7a28aa10ea98e89447d7021d78c9c22deb2d5"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-Light.ttf",
+      "sha1": "f3570e2dfbde568cf93e1f6d7a7fe5bb7ee9c8ff"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-Light.woff",
+      "sha1": "73364cc63d572323d3f95621399c83d918eea68b"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-Light.woff2",
+      "sha1": "8683cb393f19f345bc82b0722b761901d1e1fa2d"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-LightItalic.ttf",
+      "sha1": "5e1dfad008c496f8cc7d07a5c99abe0fda02a4c2"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-LightItalic.woff",
+      "sha1": "581ee294a0400fa372e47ab3ef287ae4fd1e7682"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-LightItalic.woff2",
+      "sha1": "f756e6dce59552752f91248995bb556a55f8b610"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-Medium.ttf",
+      "sha1": "c33580c07a6bebf241502bbf1ea0c93351fb26d1"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-Medium.woff",
+      "sha1": "a9142a94c8df03b703175a8b9307127a75efabb1"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-Medium.woff2",
+      "sha1": "d70a3c183a5711a9f071366b843e2ce7c0991b8e"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-MediumItalic.ttf",
+      "sha1": "ee792e003062a68c2e249916595fdbca8d79539b"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-MediumItalic.woff",
+      "sha1": "44f9aa827a381cd1af7539a4d88438b2995d7eca"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-MediumItalic.woff2",
+      "sha1": "ee26f084f0ae32bdfc71c3c988ba4c1562fca155"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-Regular.ttf",
+      "sha1": "fde55a2c923a6db7250b5ebcde8de4c0f67a8248"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-Regular.woff",
+      "sha1": "4084153f8cb851f993348908172f0b17bf8ed24f"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-Regular.woff2",
+      "sha1": "ff7fa60dd128cc50da9d5472f7af15ce28a56f9e"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-Semibold.ttf",
+      "sha1": "7b76cc034c7107618b1bada22a035e6d46840196"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-Semibold.woff",
+      "sha1": "660bd333c549a964b12ce4d4b95d488e6d62eb51"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-Semibold.woff2",
+      "sha1": "04ee7f2a419ab2e99d25524f9e58df9f5e4d1c28"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-SemiboldItalic.ttf",
+      "sha1": "fb3634905b05d2cfb9b727fa8c1540d92ce2f75d"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-SemiboldItalic.woff",
+      "sha1": "0a36a751c304e5e870fb1928fac4e97b891c81f0"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-SemiboldItalic.woff2",
+      "sha1": "8e13fa9d41e7cf74f488aab8c80d1a2c89f1c416"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-Thin.ttf",
+      "sha1": "ad8377cb7fbbfee42ff7186fde272374b10cccd7"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-Thin.woff",
+      "sha1": "5dfb4d0cb6bede17a8576682ca3300ef54edde0f"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-Thin.woff2",
+      "sha1": "9cb42ab3eaa9e4d4a72339ccd28e4ab489519482"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-ThinItalic.ttf",
+      "sha1": "a0ae9a857981aa7edb0a8e22cc85fd9851e0fee7"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-ThinItalic.woff",
+      "sha1": "1e1dab596da758daffe2a8d41764c51c0a995ee2"
+    },
+    {
+      "path": "src/assets/fonts/Lato/Lato-ThinItalic.woff2",
+      "sha1": "d6956cd7f1f1188ddef500d17cd8dd7969983c5d"
+    },
+    {
+      "path": "src/assets/fonts/Lato/stylesheet.css",
+      "sha1": "feb26e653485ee3ef1dee2480c2082093e74ff8b"
+    }
+  ]
+}
